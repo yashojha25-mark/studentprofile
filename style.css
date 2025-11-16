@@ -1,0 +1,343 @@
+/* ---------- Global Reset ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f4f6fb;
+  color: #333;
+  line-height: 1.6;
+  animation: fadeIn 0.6s ease-in;
+}
+
+/* ---------- Navbar ---------- */
+header {
+  background: linear-gradient(135deg, #0072ff, #00c6ff);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 15px 0;
+  gap: 25px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.navbar a:hover {
+  background: rgba(255, 255, 255, 0.25);
+  transform: translateY(-2px);
+}
+
+/* ---------- Headings ---------- */
+h1, h2 {
+  text-align: center;
+  color: #004aad;
+  margin: 30px 0 15px;
+  letter-spacing: 0.5px;
+}
+
+/* ---------- Paragraphs ---------- */
+p {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 25px;
+  color: #444;
+}
+
+/* ---------- Homepage / Cards ---------- */
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  padding: 25px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* ---------- Profile Page ---------- */
+.profile-container {
+  max-width: 800px;
+  background: #fff;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.profile-container img {
+  display: block;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  margin: 0 auto 20px;
+  border: 3px solid #0072ff;
+}
+
+.profile-container h2 {
+  color: #0072ff;
+  margin-bottom: 10px;
+}
+
+.profile-container p {
+  text-align: center;
+  color: #555;
+}
+
+/* ---------- Courses Page ---------- */
+.course-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.course {
+  background: #fff;
+  border-left: 6px solid #0072ff;
+  border-radius: 12px;
+  padding: 20px;
+  transition: transform 0.3s;
+}
+
+.course:hover {
+  transform: translateY(-4px);
+}
+
+/* ---------- Grades Page ---------- */
+table {
+  width: 90%;
+  border-collapse: collapse;
+  margin: 30px auto;
+  background: #fff;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 15px;
+  text-align: center;
+}
+
+thead {
+  background: #0072ff;
+  color: #fff;
+}
+
+tr:nth-child(even) {
+  background: #f8f9ff;
+}
+
+tfoot {
+  background: #e3f2fd;
+  font-weight: bold;
+}
+
+/* ---------- Forms (Contact + Feedback) ---------- */
+form {
+  max-width: 600px;
+  background: #fff;
+  margin: 0 auto 40px;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+form p {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+label {
+  display: block;
+  color: #000;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: #0072ff;
+  box-shadow: 0 0 6px rgba(0, 114, 255, 0.2);
+  outline: none;
+}
+
+/* ---------- Buttons ---------- */
+button {
+  background: linear-gradient(135deg, #0072ff, #00c6ff);
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+button[type="reset"] {
+  background: #ccc;
+  color: #333;
+  margin-left: 10px;
+}
+
+button[type="reset"]:hover {
+  background: #bbb;
+}
+
+/* ---------- Address / Info Section ---------- */
+address {
+  max-width: 700px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  font-style: normal;
+}
+
+address p {
+  text-align: left;
+  margin-bottom: 15px;
+  line-height: 1.7;
+  color: #444;
+}
+
+address a {
+  color: #0072ff;
+  text-decoration: none;
+}
+
+address a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Footer (optional) ---------- */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #0072ff;
+  color: #fff;
+  font-size: 0.9rem;
+  margin-top: 40px;
+}
+
+/* ---------- Animations ---------- */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------- Responsive Design ---------- */
+@media (max-width: 768px) {
+  .navbar ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  table, form, address, .profile-container {
+    width: 90%;
+  }
+
+  th, td {
+    font-size: 0.9rem;
+    padding: 10px;
+  }
+
+  button {
+    width: 100%;
+    margin-top: 10px;
+  }
+}
+
+/* 🌗 Toggle switch design */
+.theme-switch {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  display: inline-block;
+  width: 60px;
+  height: 34px;
+}
+
+.theme-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  transition: .4s;
+  border-radius: 34px;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 26px;
+  width: 26px;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  transition: .4s;
+  border-radius: 50%;
+}
+
+/* move knob when checked */
+input:checked + .slider {
+  background-color: #2196F3;
+}
+
+input:checked + .slider:before {
+  transform: translateX(26px);
+}
+
